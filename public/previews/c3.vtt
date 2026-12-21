@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.000
+Artificial Intelligence
+
+00:00:07.000 --> 00:00:14.000
+Split data before fitting a model. Training data is used for fitting. The test set is reserved for final evaluation.
+
+00:00:14.000 --> 00:00:21.000
+Compare two classifiers on a public flower dataset.

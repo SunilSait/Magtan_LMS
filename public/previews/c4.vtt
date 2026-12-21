@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.000
+Python Programming
+
+00:00:07.000 --> 00:00:14.000
+Use def to define a function in Python. A return statement sends a result to the caller.
+
+00:00:14.000 --> 00:00:21.000
+Write a reusable expense calculator.
